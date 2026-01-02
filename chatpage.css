@@ -1,0 +1,43 @@
+.bg-container{
+    background-image:url("https://d2clawv67efefq.cloudfront.net/ccbp-static-website/chatbg.png");
+    background-size:cover;
+    height:100vh;
+}
+.name{
+    color:white;
+    font-family:"Roboto";
+    text-align:center;
+    font-size:35px;
+}
+.name-container{
+    background-color:#323f4b;
+    height:90px;
+    padding:12px;
+    margin-bottom:90px;
+}
+.chat-container{
+    margin:40px;
+}
+.chat-1{
+    color:white;
+    background-color:#47a3f3;
+    text-align:right;
+    border-top-left-radius:8px;
+    border-top-right-radius:8px;
+    border-bottom-left-radius:8px;
+    font-family:"Roboto";
+    padding:20px;
+    font-size:24px;
+  
+}
+.chat-2{
+    color:white;
+    background-color:#52606d;
+      text-align:left;
+    border-top-left-radius:8px;
+    border-top-right-radius:8px;
+    border-bottom-right-radius:8px;
+    font-family:"Roboto";
+    padding:28px;
+    font-size:28px;
+}

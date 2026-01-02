@@ -1,0 +1,58 @@
+.div-container{
+    background-color:skyblue;
+   text-align:center;
+}
+.heading{
+    text-align:right;
+}
+
+
+.bg-container{
+    background-image: url("../image/tourism.jpg");
+    background-size:cover;
+    height:100vh;
+    text-align:center;
+    margin:24px;
+}
+
+/*.bg-container{
+    background-image: url("../image/tourism.jpg");
+    background-size:contain;
+    background-repeat: no-repeat;
+}*/
+
+
+.bg-container2{
+    background-image: url("../image/tourism.jpg");
+    background-size:cover;
+    height:100vh;
+    text-align:center;
+}
+
+.card{
+    background-color:red;
+    /*border-radius:12px;*/
+    border-top-right-radius: 12px;
+    border-bottom-left-radius: 12px;
+    padding:12px;
+}
+.heading1{
+    color:white;
+    text-align:right;
+    border-radius:12px;
+    border-color:violet;
+    border-style:solid;
+    border-width:4px;
+    /*border:12px dashed blue;*/
+}
+.button1{
+    background-color:aqua;
+    border-style:solid;
+    border-color:pink;
+    border-radius:20px;
+    border-width:8px;
+    width:140px;
+    height:80px;
+    padding:10px;
+    /*text-align:left;*/
+}

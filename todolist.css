@@ -1,0 +1,51 @@
+.todo-card-container{
+    background-image:url("https://d2clawv67efefq.cloudfront.net/ccbp-static-website/todolistbg.png");
+    background-size:cover;
+    height:100vh;
+}
+.todo-header-container{
+    text-align:center;
+    color:white;
+    font-family:"Roboto";
+}
+.todo-header-name{
+    font-size:68px;
+}
+.todo-card-caption{
+    font-size:32px;
+    font-weight:500;
+    margin-left:12px;
+}
+.todo-title-container{
+    margin-left:4px;
+}
+.todo-title-name{
+    color:white;
+    font-family:"Roboto";
+    font-weight:bold;
+    font-size:40px;
+}
+.todo-title-description{
+    color:white;
+    font-family:"Roboto";
+    font-size:32px;
+    font-weight:500;
+}
+.todo-footer{
+    text-align:center;
+}
+.button{
+    background-color:orange;
+    height:60px;
+    color:white;
+    width:140px;
+    font-size:25px;
+    font-weight:600;
+}
+.todo-footer-sec{
+    color:white;
+    font-family:"Roboto";
+    text-decoration:underline;
+    font-size:22px;
+    font-weight:500;
+}
